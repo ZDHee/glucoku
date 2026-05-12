@@ -4,8 +4,6 @@
 
 **An AI-powered glucose monitoring companion app with real-time IoT device integration, food scanning, and personalized health insights.**
 
-[Live Demo](https://gordonlamyc.github.io/glucoku-my-care-main) · [Report Bug](https://github.com/gordonlamyc/glucoku-my-care-main/issues) · [Request Feature](https://github.com/gordonlamyc/glucoku-my-care-main/issues)
-
 </div>
 
 ---
