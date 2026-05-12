@@ -31,6 +31,7 @@
 Built for users managing diabetes, Glucoku empowers them with tools to scan meals, log glucose data, receive personalized dietary advice, and track trends — all from a single, beautiful interface.
 
 Build by the team : Tang Jac Tze, Lam Yean Chin, Hee Zhi Ding, Ng Mun Shen, Fu Ly Ning, Choo Zi Ying
+
 ---
 
 ## ✨ Features
